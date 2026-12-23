@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jogja Bersama, 5–9 Januari 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Poppins:wght@200;300;500&family=Oswald:wght@300&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--g:#8fcf9c;--bd:#ffffff1c}*{box-sizing:border-box;margin:0;letter-spacing:0}html{scroll-behavior:smooth}
+body{font:300 14px/1.6 Poppins,sans-serif;background:#070707;color:#eee;overflow-x:hidden}
+h1,h2,h3{font-weight:200;line-height:1.15}h2{font-size:clamp(30px,8vw,48px);text-align:center;padding:48px 8px 22px}h3{font-size:18px;font-weight:300}
+em{font-style:normal;color:#999}
+button,.b,input{font:300 13px Poppins,sans-serif}
+button,.b{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 14px;border:1px solid #ffffff55;border-radius:30px;background:none;color:inherit;text-decoration:none;cursor:pointer}
+svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hero{min-height:100svh;background:#222;display:grid;grid-template-columns:1fr minmax(0,430px) 1fr;align-items:center;gap:20px;padding:70px 18px 80px;position:relative}
+.hero b{display:block;font-weight:200;font-size:56px;line-height:1.1;color:#bbb}.hero h1{font-size:clamp(34px,5vw,58px)}.sp{font-size:12px;margin-top:8px;color:#ccc}
+.right{justify-self:end;max-width:110px;border-left:1px solid #777;padding-left:12px}
+.stack{position:relative;width:100%;aspect-ratio:5/7;perspective:800px}
+.c{position:absolute;border-radius:14px;background:linear-gradient(140deg,#4d6a58,#1d2a23) center/cover;box-shadow:0 14px 24px #0009;transition:all .8s ease;overflow:hidden;cursor:pointer;display:flex;align-items:flex-end}
+.c span{padding:4px 12px;font-size:11px;width:100%;background:linear-gradient(transparent,#000b)}
+.top{position:absolute;top:14px;right:14px}.go{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);white-space:nowrap}
+.wrap{max-width:1000px;margin:auto;padding:0 12px}.dark{padding-bottom:30px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:12px}.tabs button{flex:none}.on{background:#24573a;border-color:var(--g)}
+.map{width:100%;height:260px;border:0;border-radius:14px;background:#181818;margin-bottom:10px}
+.box{border:1px solid var(--bd);border-radius:16px;background:#0e0e0e;overflow:hidden;margin:14px 0}
+table{width:100%;border-collapse:collapse}td,th{padding:12px 10px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top;overflow-wrap:anywhere}th{font-weight:500;font-size:12px;color:var(--g);background:#14201a}
+.time{width:66px;color:var(--g);font-weight:500}
+.ph{float:right;width:64px;height:64px;margin:0 0 6px 8px;border-radius:10px;background:#1d2a23 center/cover}
+.meta{font-size:12px;color:#aaa}.cost{color:var(--g);font-size:12px}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;clear:both}
+.car{position:relative;padding:0}.cards{display:flex;align-items:stretch;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:14px 8%}
+.card{flex:0 0 100%;max-width:340px;scroll-snap-align:center;border:1px solid var(--bd);border-radius:18px;padding:20px 14px;background:#0e0e0e;font-size:13px}
+.card.hi{background:radial-gradient(circle at 50% 0,#35502f,#0f130f 70%)}.card h3{text-align:center;margin-bottom:8px}.card td{padding:8px 4px}.card td+td{text-align:right;color:var(--g)}
+.av{width:64px;height:64px;border-radius:50%;margin:0 auto 10px;background:#24362b center/cover}
+.nav{display:flex;justify-content:center;gap:12px}.nav button{width:44px;padding:0}
+.rows{margin-top:36px;-webkit-mask:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+.row{display:flex;justify-content:center;gap:10px;margin-bottom:10px}.row i{flex:0 0 clamp(92px,13vw,150px);aspect-ratio:1;border-radius:12px;background:#1d2a23 center/cover}.row:nth-child(2){transform:translateX(52px)}
+#budget{font-size:11px}#budget td,#budget th{padding:10px 5px}#budget tr:last-child{color:var(--g);font-weight:500}
+.note{font-size:12px;color:#999}.end{font-size:clamp(30px,8vw,52px);padding-top:56px}
+.foot{padding-bottom:28px}
+dialog{margin:auto;border:0;border-radius:16px;padding:20px;width:min(92vw,400px);max-height:90vh}dialog::backdrop{background:#000c}dialog button{color:#111;border-color:#999}
+input{width:100%;font-size:16px;padding:9px;margin:2px 0 10px;border:1px solid #bbb;border-radius:8px}
+@media(min-width:760px){#budget{font-size:14px}.plan{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;align-items:start}.side{order:2;position:sticky;top:14px;margin-top:14px}.map{height:420px}.cards{padding-inline:33%}}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr);align-content:center;text-align:center}.stack{max-width:360px;margin:auto}.right{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.af{overflow:hidden}
+#budget td,#budget th{overflow-wrap:normal;padding:9px 4px}
+.hero b,.hero h1{font-family:Oswald,sans-serif;font-weight:300;text-transform:uppercase}
+.hero b{font-size:72px}.hero h1{font-size:clamp(46px,7vw,64px);line-height:1}
+.sp{text-transform:uppercase;font-size:10px;line-height:1.9}.sp,.sp *{letter-spacing:.3em}
+em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400}
+.hero{background:transparent}
+#bg{position:fixed;inset:0;z-index:-1;pointer-events:none}#bg i{position:absolute;inset:0;background:center/cover;opacity:0;transition:opacity 2s}#bg i.on{opacity:1;border:0}#bg:after{content:"";position:absolute;inset:0;background:linear-gradient(#000a,#000b)}
+@media(max-width:600px){
+body{font-size:13px}h2{font-size:28px;padding:32px 8px 16px}h3{font-size:15px}.stop h3{font-size:15px}
+.hero{padding:58px 16px 68px;gap:14px}.hero b{font-size:40px}.hero h1{font-size:34px}.sp{font-size:9px;margin-top:4px}
+.stack{width:min(300px,78vw,38svh);min-width:220px}.c span{font-size:9px;padding:2px 8px}
+button,.b{font-size:12px;min-height:36px;padding:6px 12px}.top{top:10px;right:10px;font-size:11px}.go{bottom:16px}
+.wrap{padding:0 10px}.map{height:200px}.box{border-radius:12px;margin:10px 0}td,th{padding:10px 8px}
+.time{width:48px;font-size:11px}.ph{width:52px;height:52px}.meta,.cost{font-size:11px}.act{gap:6px;margin-top:8px}
+.card{max-width:280px;padding:16px 12px;font-size:12px}.av{width:52px;height:52px}.cards{padding:10px 8%}
+.row i{flex-basis:72px;border-radius:9px}.row{gap:8px;margin-bottom:8px}.rows{margin-top:24px}
+.end{font-size:30px;padding-top:36px}}
+h1,h2,.hero b,.sp,.note,.foot p{text-shadow:0 1px 10px #000}
+/* efek kaca */
+.box,.card,.tabs button,.act button,.act .b,.nav button,.top,.go,#route{background:linear-gradient(135deg,#ffffff24,#ffffff0a);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border:1px solid #ffffff38;box-shadow:inset 0 1px 0 #ffffff40,0 8px 28px #0005}
+.card.hi{background:linear-gradient(150deg,#78c88c55,#ffffff0d)}
+.tabs button.on{background:#2f8a5599;border-color:#a6e6b6}
+th{background:#ffffff17}td,th{border-color:#ffffff24}
+.meta,.note{color:#ddd}
+/* Inter Tight untuk judul dan tombol, Poppins hanya untuk deskripsi */
+h1,h2,h3,button,.b,th,.time,figcaption,.c span,#budget tr:last-child{font-family:'Inter Tight',sans-serif}
+.hero h1{font-family:Oswald,sans-serif}em{font-family:'Playfair Display',Georgia,serif}
+.box,.card{background:linear-gradient(135deg,#ffffff1a,#ffffff05),#0006}.card.hi{background:linear-gradient(150deg,#78c88c55,#ffffff08),#0006}
+</style></head><body>
+
+<div id="bg" aria-hidden="true"></div>
+<header class="hero">
+<button class="top" id="mode"></button>
+<div><b>05</b><h1>Jogja<br>Bersama</h1><p class="sp">5–9 Januari 2027<br>8 orang, satu cerita</p></div>
+<div class="stack" id="stack"></div>
+<p class="sp right">Lebih dari sekadar liburan</p>
+<a class="b go" href="#jalan">Lihat perjalanan</a>
+</header>
+
+<main class="dark" id="jalan"><div class="wrap">
+<h2>Perjalanan kita</h2>
+<div class="tabs" id="tabs"></div>
+<div class="plan">
+<div class="side"><div><iframe class="map" id="map" title="Peta lokasi" loading="lazy"></iframe><a class="b" id="route" target="_blank">Buka rute hari ini</a></div></div>
+<div><div id="list"></div><div class="act" id="tools"></div></div>
+</div></div></main>
+
+<div class="af">
+<h2>Masih ada <em>pilihan lain<br>untuk</em> kita</h2>
+<div class="car"><div class="cards" id="alt"></div></div><div class="nav"><button data-go="-1" aria-label="Sebelumnya"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button data-go="1" aria-label="Berikutnya"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="rows" id="rows" aria-hidden="true"></div>
+<div class="wrap"><h2>Anggaran <em>8 orang</em></h2>
+<div class="box"><table id="budget"></table></div><p class="note">Perkiraan. Belum termasuk sewa mobil/sopir, penginapan, loker, dan biaya pondok.</p>
+<h2 class="end">Rekam <em>cerita kita</em></h2>
+<div class="foot"><div class="box"><table><tr><th>Bagian</th><th>Isi video (3–5 menit)</th></tr><tr><td>Pembuka</td><td>Peta Jogja, 8 orang menyebut nama</td></tr><tr><td>Rindu</td><td>Pertemuan di pondok</td></tr><tr><td>Jelajah</td><td>Candi dan perjalanan</td></tr><tr><td>Tawa</td><td>Main air dan makan</td></tr><tr><td>Puncak</td><td>Busana Jawa, Malioboro, Tugu</td></tr><tr><td>Penutup</td><td>Kesan tiap orang</td></tr></table></div>
+<p>Peserta: Bapak, Mama, Kak Adi, Mbak Elis, Alif, Azam, Khalila, Cimil. Rekam klip 5–10 detik dengan suara asli.</p><a class="b" href="#">Kembali ke atas</a></div></div></div>
+
+<dialog id="dlg"></dialog>
+
+<script>
+const HOME="Jl. Anggajaya 2 No. A3, Condongcatur, Sleman";
+// jam | kegiatan | lokasi peta | km dari titik sebelumnya | biaya | foto (judul Wikipedia) | catatan
+const RAW=[
+["Pagi|Pamit dari rumah|"+HOME+"|0||Yogyakarta|Pelukan pertama, serah bekal, pesan Bapak dan Mama",
+"Siang|Komplek S Al-Munawwir|Jl. Dongkelan 327A, Krapyak Kulon, Sewon, Bantul|13||Pondok_Pesantren_Al-Munawwir|Foto di gerbang dan lambaian pisah",
+"Sore|Singgah makan: Bakmi Kadin|Bakmi Kadin, Jl. Bintaran Kulon 3 Yogyakarta|5|Rp30–55 rb/orang|Bakmi_Jawa|Searah saat pulang dari Krapyak"],
+["06.30|Sarapan sego berkat|Sego Berkat Bu Is, Jl. Persatuan Sleman|1.2|Rp20–35 rb/orang|Nasi|Dibungkus",
+"08.00|Candi Prambanan|Candi Prambanan|15|Dewasa Rp50 rb, anak Rp25 rb|Candi_Prambanan|Foto 8 orang",
+"11.15|Sop iga Pak Bayu|Sop Iga Pak Bayu, Jl. Yudistiro 2 Ngaglik|16|Rp50–100 rb/orang|Sop|Makan siang, lalu pulang istirahat",
+"18.30|Sate klathak Pangestu|Sate Klathak Pangestu, Jl. Damai 10 Ngaglik|5|Rp35–60 rb/orang|Sate_klatak|Makan malam"],
+["09.00|Main air di Jogja Bay|Jogja Bay Waterpark Maguwoharjo|5|Rp60–130 rb/orang|Taman_air|Bawa baju renang",
+"13.15|Zona Bakso|Zona Bakso, Jl. Persatuan Sleman|6|Rp25–50 rb/orang|Bakso|Lalu istirahat di rumah",
+"18.00|LOR SAWAH|LOR SAWAH, Jl. Cendrawasih 35 Condongcatur|0.2|Rp20–45 rb/orang|Sawah|Dekat rumah, jalan kaki"],
+["07.00|Sarapan sego berkat|Sego Berkat Bu Is, Jl. Persatuan Sleman|1.2|Rp20–35 rb/orang|Nasi|Dibungkus",
+"08.45|Keraton Yogyakarta|Keraton Yogyakarta, Jl. Rotowijayan|10|Dewasa Rp15 rb, anak Rp10 rb|Keraton_Ngayogyakarta_Hadiningrat|Baju biasa yang sopan",
+"09.45|Foto busana Jawa|FH Potret, Jl. Pangurakan 6 Yogyakarta|0.8|Rp25 rb/baju + Rp5 rb/file|Kebaya|Pesan lewat WA. Cadangan Mbah Dhe 0877-6738-6376. Busana ini tidak boleh di museum Keraton",
+"11.15|Salat Jumat|Masjid Gedhe Kauman Yogyakarta|0.6||Masjid_Gedhe_Kauman|",
+"12.30|Masakan keraton, Bale Raos|Bale Raos, Jl. Magangan Kulon 1|0.8|Rp50–100 rb/orang|Gudeg|Makan siang",
+"14.00|Bakpia Pathok 25|Bakpia Pathok 25, Jl. KS Tubun Yogyakarta|2|Oleh-oleh Rp300–800 rb|Bakpia|",
+"14.45|Beringharjo dan Malioboro|Pasar Beringharjo Yogyakarta|1.5||Jalan_Malioboro|Parkir Beskalan",
+"16.30|Titik Nol, foto dan andong|Titik Nol Kilometer Yogyakarta|0.5|Rp80–160 rb|Andong|",
+"17.30|Tugu dan kopi joss|Jos Coffee Tugu, Jl. Mangkubumi 62|2|Rp15–35 rb/orang|Tugu_Yogyakarta|Tiba di rumah ±19.30"],
+["07.00|Sarapan Soto Kudus Menara|Soto Kudus Menara, Jl. Anggajaya 1|1|Rp20–35 rb/orang|Soto|Sambil berkemas",
+"09.00|Masjid Gedhe Mataram|Masjid Gedhe Mataram Kotagede|13|Infak sukarela|Kotagede|Masjid dan kampung lama",
+"10.00|Yangko Mira|Yangko Mira Prenggan Kotagede|1|Rp100–250 rb|Yangko|Jajanan",
+"11.00|Bakmi Mbah Gito|Bakmi Mbah Gito, Jl. Nyi Ageng Nis 9 Kotagede|1|Rp30–50 rb/orang|Bakmi_Jawa|Pulang, rekam kesan tiap orang"]];
+const KEY="tripJogja1";
+const fresh=()=>RAW.map(d=>d.map(s=>s.split("|")));
+let data,day=0,admin=false;
+try{data=JSON.parse(localStorage.getItem(KEY))||fresh()}catch(e){data=fresh()}
+const $=i=>document.getElementById(i);
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const q=encodeURIComponent;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){alert("Perubahan tidak bisa disimpan di browser ini")}render()};
+
+// foto asli diambil dari Wikipedia (perlu internet)
+const cache={};
+function photo(el,title){
+ cache[title]??=fetch("https://id.wikipedia.org/api/rest_v1/page/summary/"+q(title)).then(r=>r.json()).then(j=>j.thumbnail?.source).catch(()=>null);
+ cache[title].then(u=>{if(!u)return;const big=u.replace(/\/\d+px-/,"/500px-"),i=new Image();
+ const set=x=>el.style.backgroundImage=`url("${x}")`;i.onload=()=>set(big);i.onerror=()=>set(u);i.src=big});
+}
+const NAMES=["Candi_Prambanan","Keraton_Ngayogyakarta_Hadiningrat","Tugu_Yogyakarta","Jalan_Malioboro","Taman_Sari_Yogyakarta"];
+const LABEL=["Candi Prambanan","Keraton Yogyakarta","Tugu Jogja","Malioboro","Taman Sari"];
+const SLOT=[[0,74,12,18,2],[13.5,86,14,14,0],[30,100,40,0,0],[72.5,86,14,-14,0],[88,74,12,-18,2]];
+const cards=NAMES.map((n,i)=>{const c=document.createElement("div");c.className="c";c.innerHTML=`<span>${LABEL[i]}</span>`;$("stack").append(c);photo(c,n);c.pos=i;return c});
+function place(c){const[t,w,h,r,b]=SLOT[c.pos];Object.assign(c.style,{top:t+"%",width:w+"%",left:(100-w)/2+"%",height:h+"%",transform:`rotateX(${r}deg)`,filter:b?"blur(1px) brightness(.7)":"none",zIndex:c.pos==2?2:1,opacity:1})}
+function spin(){cards.forEach(c=>{c.pos=(c.pos+1)%5;if(c.pos){place(c);return}
+ c.style.transition="none";place(c);c.style.top="-8%";c.style.opacity=0;c.offsetHeight;c.style.transition="";place(c)})}
+cards.forEach(c=>{place(c);c.onclick=()=>spin()});
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(spin,2500);
+const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const PIN=svg("M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11zM12 8a2 2 0 100 4 2 2 0 000-4z"),NAV=svg("M3 11l18-8-8 18-2-8z"),PEN=svg("M4 20h4L19 9l-4-4L4 16z"),BIN=svg("M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"),PLUS=svg("M12 5v14M5 12h14");
+const show=place=>$("map").src=`https://maps.google.com/maps?q=${q(place)}&z=15&output=embed`;
+function render(){
+ $("mode").textContent=admin?"Keluar admin":"Mode keluarga · Masuk admin";
+ $("tabs").innerHTML=data.map((_,i)=>`<button class="${i==day?'on':''}" data-d="${i}">Hari ${i+1}, ${i+5} Jan</button>`).join("");
+ const L=data[day];
+ $("list").innerHTML=`<div class="box"><table><tr><th>Jam</th><th>Kegiatan dan lokasi</th></tr>${L.map((s,i)=>`<tr><td class="time">${esc(s[0])}</td><td><div class="ph"></div><h3>${esc(s[1])}</h3>
+<div class="meta">${esc(s[2])}</div>${s[6]?`<div>${esc(s[6])}</div>`:""}${+s[3]?`<div class="meta">Jarak ± ${esc(s[3])} km dari ${i?"titik sebelumnya":"rumah"}</div>`:""}<div class="cost">${esc(s[4])}</div>
+<div class="act"><button data-see="${i}">${PIN}Peta</button><a class="b" target="_blank" href="https://www.google.com/maps/dir/?api=1&origin=${q(i?L[i-1][2]:HOME)}&destination=${q(s[2])}">${NAV}Arah</a>
+${admin?`<button data-edit="${i}">${PEN}Ubah</button><button data-del="${i}">${BIN}Hapus</button>`:""}</div></td></tr>`).join("")||'<tr><td colspan="2">Belum ada rencana hari ini.</td></tr>'}</table></div>`;
+ document.querySelectorAll(".ph").forEach((e,i)=>photo(e,L[i][5]||"Yogyakarta"));
+ $("tools").innerHTML=admin?`<button data-edit="-1">${PLUS}Tambah rencana</button><button data-reset>Kembalikan data awal</button>`:"";
+ const way=L.slice(0,9).map(s=>s[2]).join("|");
+ $("route").href=`https://www.google.com/maps/dir/?api=1&origin=${q(HOME)}&destination=${q(HOME)}&waypoints=${q(way)}`;
+ show(L[0]?.[2]||HOME);
+}
+function dialog(html,onOk){const d=$("dlg");d.innerHTML=`<form method="dialog">${html}<button value="ok">Simpan</button> <button value="x" formnovalidate>Batal</button></form>`;
+ d.returnValue="";d.onclose=()=>{if(d.returnValue=="ok")onOk(new FormData(d.firstChild))};d.showModal()}
+const field=(n,l,v="",t="text",r="")=>`<label>${l}<input name="${n}" type="${t}" value="${esc(v)}" ${r}></label>`;
+
+$("mode").onclick=()=>{if(admin){admin=false;return render()}
+ dialog(field("u","Username")+field("p","Password","","password"),f=>{if(f.get("u")=="Alif"&&f.get("p")=="admin"){admin=true;render();location.hash="jalan"}else alert("Username atau password salah")})};
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const x=b.dataset,L=data[day];
+ if(x.d){day=+x.d;render()}
+ if(x.see){show(L[x.see][2]);$("map").scrollIntoView({block:"center"})}
+ if(x.del&&admin&&confirm("Hapus rencana ini?")){L.splice(+x.del,1);save()}
+ if("reset"in x&&confirm("Semua perubahan akan hilang. Lanjutkan?")){data=fresh();save()}
+ if(x.edit&&admin){const i=+x.edit,s=L[i]||["","","","","","Yogyakarta",""];
+  dialog(["Jam","Kegiatan","Lokasi (nama dan alamat)","Jarak km","Biaya"].map((l,k)=>field(k,l,s[k],"text",k<3?"required":"")).join("")+field(6,"Catatan",s[6]),f=>{
+   const n=s.slice();[0,1,2,3,4,6].forEach(k=>n[k]=f.get(String(k)));
+   if(n[2]!=s[2]&&n[3]==s[3])n[3]="";
+   i<0?L.push(n):L[i]=n;save()})}});
+
+const ALT=[["Makan malam hari 1","Angkringan Anggajaya (dekat rumah) Rp15–30 rb · Gudeg Sagan Rp30–55 rb · Sate Klathak Pak Jede Rp35–70 rb · Bakmi Kadin Rp30–55 rb · Pesan antar Rp25–50 rb + ongkir"],
+["Hari 2","Ratu Boko → Tebing Breksi (14.00) · Pasar Kotagede → Bakmi Mbah Gito · Monjali → Pak Bayu · Pakuwon Mall bila hujan"],
+["Hari 3","Taman Sari → Alun-Alun Kidul · Studio Alam Gamplong · SKE City Park · Pakuwon Mall bila hujan · Makan: Gudeg Sagan"],
+["Hari 4","Foto di Memobayaa Kotagede 0852-0538-9646 · Blangkon Creative 0813-9228-9099 · Taman Sari → Keraton → bakpia · Santai lalu belanja"],
+["Hari 5","Taman Sari → gudeg · Tebing Breksi → makan siang · Pakuwon Mall · Santai → Taman Kuliner"],
+["Makan dekat rumah","Warung Pak Purnomo ±300 m (09–19) · Lalapan Cak Gendot ±500 m (11–22) · Angkringan Anggajaya ±300 m (10–24)"]];
+const AV=["Angkringan","Ratu_Boko","Taman_Sari_Yogyakarta","Kebaya","Tebing_Breksi","Gudeg"];
+const al=$("alt");al.innerHTML=ALT.map(a=>`<div class="card"><div class="av"></div><h3>${a[0]}</h3><table>${a[1].split(" · ").map(x=>{const m=x.match(/^(.*?) (Rp.*|\(.*\)|0\d{3}-.*)$/);return m?`<tr><td>${m[1]}</td><td>${m[2].replace(/[()]/g,"")}</td></tr>`:`<tr><td colspan="2">${x}</td></tr>`}).join("")}</table></div>`).join("");
+al.querySelectorAll(".av").forEach((e,i)=>photo(e,AV[i]));
+function glow(){const m=al.getBoundingClientRect(),x=m.left+m.width/2;[...al.children].forEach(c=>{const r=c.getBoundingClientRect();c.classList.toggle("hi",r.left<=x+6&&r.right>x-6)})}
+al.onscroll=glow;addEventListener("resize",glow);
+document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>al.scrollBy({left:b.dataset.go*(al.firstChild.offsetWidth+12),behavior:"smooth"}));
+const G=["Candi_Prambanan","Ratu_Boko","Taman_Sari_Yogyakarta","Tugu_Yogyakarta","Jalan_Malioboro","Keraton_Ngayogyakarta_Hadiningrat","Kotagede","Gudeg","Bakpia","Andong","Sate_klatak","Kebaya","Tebing_Breksi","Angkringan","Bakmi_Jawa"];
+$("rows").innerHTML=[0,1,2].map(()=>`<div class="row">${"<i></i>".repeat(5)}</div>`).join("");
+document.querySelectorAll(".row i").forEach((e,i)=>photo(e,G[i]));
+glow();
+const B=["Hari|Makan|Tiket|Transpor|Total","1|520–960 rb|—|150–250 rb|670 rb–1,21 jt","2|840 rb–1,56 jt|400 rb|200–300 rb|1,44–2,26 jt","3|520 rb–1,04 jt|480 rb–1,04 jt|150–250 rb|1,15–2,33 jt","4|680 rb–1,36 jt|820 rb–1,52 jt|280–460 rb|1,78–3,34 jt","5|400–680 rb|100–250 rb|150–250 rb|650 rb–1,18 jt","Total||||Rp5,69–10,32 jt"];
+$("budget").innerHTML=B.map((r,i)=>"<tr>"+r.split("|").map(c=>i?`<td>${c}</td>`:`<th>${c}</th>`).join("")+"</tr>").join("");
+render();
+// latar paling belakang: foto HD Jogja (Wikimedia Commons), berganti tiap 8 detik
+const BG=["Iconic sign at Teras Malioboro 1 at night.jpg", "Eastern face of Eastern Gate, Taman Sari, Yogyakarta, 2014-05-07.jpg", "wiki:Candi_Prambanan", "Prambanan silhouette at twilight.jpg", "Prambanan Temple at Night.jpg", "Pertunjukan Wayang Kulit.jpg", "Tarian Wayang Orang.jpg", "Ramayana Prambanan 9.jpg"];
+const url=(f,w)=>f.startsWith("wiki:")?fetch("https://id.wikipedia.org/api/rest_v1/page/summary/"+f.slice(5)).then(r=>r.json()).then(j=>j.originalimage?.source||j.thumbnail?.source||""):Promise.resolve(`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(f)}?width=${w}`);
+const W=innerWidth<700?1280:1920;
+function slide(k){const next=t=>setTimeout(()=>slide((k+1)%BG.length),t);
+ url(BG[k],W).then(u=>{const d=document.createElement("i"),im=new Image();
+ im.onload=()=>{d.style.backgroundImage=`url("${u}")`;const old=[...$("bg").children];$("bg").append(d);d.offsetHeight;d.className="on";setTimeout(()=>old.forEach(x=>x.remove()),2100);next(8000)};
+ im.onerror=()=>next(1500);im.src=u}).catch(()=>next(1500))}
+slide(0);
+</script></body></html>
